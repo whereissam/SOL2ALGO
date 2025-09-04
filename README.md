@@ -2,12 +2,6 @@
 
 AI-powered assistant for migrating smart contracts from Solidity to Algorand. Built with React frontend, Rust backend, and RAG system using Qdrant + Gemini API.
 
-![Frontend Interface](https://i.imgur.com/La8gAlS.png)
-
-![Migration Assistant](https://i.imgur.com/L4k2avn.png)
-
-![SOL2ALGO](https://i.imgur.com/cjwG43G.png)
-
 ## 🎯 Overview
 
 The SOL2ALGO Migration Assistant helps developers seamlessly migrate smart contracts from Solidity to Algorand through:
